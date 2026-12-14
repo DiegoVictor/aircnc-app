@@ -4,9 +4,11 @@
   "main": "index.ts",
   "private": true,
   "scripts": {
-    "android": "yarn react-native run-android",
-    "start": "react-native start",
-    "test": "jest --runInBand"
+    "start": "expo start",
+    "android": "expo start --android",
+    "ios": "expo start --ios",
+    "web": "expo start --web",
+    "test": "jest"
   },
   "dependencies": {
     "@expo/ui": "~58.0.30",
